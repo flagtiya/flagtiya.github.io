@@ -29,7 +29,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 .hero-summary { max-width: 570px; margin: 22px 0 0; color: #c7d0cf; font-size: 16px; line-height: 1.75; }
 .hero-links { display: flex; gap: 22px; margin-top: 22px; font: 14px/1.5 Arial, sans-serif; }
 .hero-links a { color: var(--warm); }
-.hero-figure { width: min(100%, 580px); margin: 0 auto; }
+.hero-figure { width: min(100%, 380px); margin: 0 auto; mix-blend-mode: screen; }
 .hero-figure img { display: block; width: 100%; height: auto; }
 .content-wide { width: min(1220px, calc(100% - 68px)); margin-inline: auto; }
 .research-index { padding-block: 64px 72px; }
@@ -88,7 +88,6 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
   .hero-summary, .hero-role { width: 100%; min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
   .hero-copy h1 { font-size: clamp(46px, 9vw, 60px); }
   .hero-summary { max-width: 670px; overflow-wrap: break-word; }
-  .hero-figure { width: min(100%, 490px); margin-right: 0; }
   .content-wide { width: min(100% - 44px, 640px); }
   .research-index { padding-block: 48px 54px; }
   .research-flow { display: flex; flex-direction: column; align-items: stretch; }
